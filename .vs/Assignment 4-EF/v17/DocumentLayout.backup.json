@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|c:\\users\\yasse\\onedrive\\desktop\\route .net\\c# assignment\\assignment 4-ef\\assignment 4-ef\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|solutionrelative:assignment 4-ef\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Migrations\\20260426013538_FixDecimalPrecision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assignment 4-EF\\Migrations\\20260426013538_FixDecimalPrecision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Migrations\\20260426013353_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assignment 4-EF\\Migrations\\20260426013353_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|c:\\users\\yasse\\onedrive\\desktop\\route .net\\c# assignment\\assignment 4-ef\\assignment 4-ef\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|solutionrelative:assignment 4-ef\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|c:\\users\\yasse\\onedrive\\desktop\\route .net\\c# assignment\\assignment 4-ef\\assignment 4-ef\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|solutionrelative:assignment 4-ef\\models\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|c:\\users\\yasse\\onedrive\\desktop\\route .net\\c# assignment\\assignment 4-ef\\assignment 4-ef\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|solutionrelative:assignment 4-ef\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|c:\\users\\yasse\\onedrive\\desktop\\route .net\\c# assignment\\assignment 4-ef\\assignment 4-ef\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|solutionrelative:assignment 4-ef\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|c:\\users\\yasse\\onedrive\\desktop\\route .net\\c# assignment\\assignment 4-ef\\assignment 4-ef\\models\\customeraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|solutionrelative:assignment 4-ef\\models\\customeraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|c:\\users\\yasse\\onedrive\\desktop\\route .net\\c# assignment\\assignment 4-ef\\assignment 4-ef\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|solutionrelative:assignment 4-ef\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|c:\\users\\yasse\\onedrive\\desktop\\route .net\\c# assignment\\assignment 4-ef\\assignment 4-ef\\data\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C83B5F4-CD82-4EBF-B6DF-E54CEDABF97A}|Assignment 4-EF\\Assignment 4-EF.csproj|solutionrelative:assignment 4-ef\\data\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260426013538_FixDecimalPrecision.cs",
+              "DocumentMoniker": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Migrations\\20260426013538_FixDecimalPrecision.cs",
+              "RelativeDocumentMoniker": "Assignment 4-EF\\Migrations\\20260426013538_FixDecimalPrecision.cs",
+              "ToolTip": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Migrations\\20260426013538_FixDecimalPrecision.cs",
+              "RelativeToolTip": "Assignment 4-EF\\Migrations\\20260426013538_FixDecimalPrecision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T01:35:38.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260426013353_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Migrations\\20260426013353_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Assignment 4-EF\\Migrations\\20260426013353_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Migrations\\20260426013353_InitialCreate.cs",
+              "RelativeToolTip": "Assignment 4-EF\\Migrations\\20260426013353_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T01:33:53.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "Assignment 4-EF\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\Transaction.cs",
+              "RelativeToolTip": "Assignment 4-EF\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T01:31:04.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CustomerAccount.cs",
+              "DocumentMoniker": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\CustomerAccount.cs",
+              "RelativeDocumentMoniker": "Assignment 4-EF\\Models\\CustomerAccount.cs",
+              "ToolTip": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\CustomerAccount.cs",
+              "RelativeToolTip": "Assignment 4-EF\\Models\\CustomerAccount.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T01:30:46.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "Assignment 4-EF\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\Account.cs",
+              "RelativeToolTip": "Assignment 4-EF\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T01:30:30.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment 4-EF\\Program.cs",
+              "ToolTip": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Program.cs*",
+              "RelativeToolTip": "Assignment 4-EF\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T01:27:59.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BankDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Data\\BankDbContext.cs",
+              "RelativeDocumentMoniker": "Assignment 4-EF\\Data\\BankDbContext.cs",
+              "ToolTip": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Data\\BankDbContext.cs",
+              "RelativeToolTip": "Assignment 4-EF\\Data\\BankDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T01:31:31.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Assignment 4-EF\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\Customer.cs",
+              "RelativeToolTip": "Assignment 4-EF\\Models\\Customer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwBEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T01:30:13.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\Branch.cs",
+              "RelativeDocumentMoniker": "Assignment 4-EF\\Models\\Branch.cs",
+              "ToolTip": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\Branch.cs",
+              "RelativeToolTip": "Assignment 4-EF\\Models\\Branch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T01:29:56.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "Assignment 4-EF\\Models\\Manager.cs",
+              "ToolTip": "C:\\Users\\yasse\\OneDrive\\Desktop\\Route .NET\\C# Assignment\\Assignment 4-EF\\Assignment 4-EF\\Models\\Manager.cs",
+              "RelativeToolTip": "Assignment 4-EF\\Models\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T01:29:33.151Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
